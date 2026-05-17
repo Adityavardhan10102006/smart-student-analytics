@@ -1,0 +1,5 @@
+2026-05-17 10:42:59,853 - SnitchMCP - INFO - SnitchMCP initialized and monitoring started.
+2026-05-17 10:42:59,854 - SnitchMCP - DEBUG - [TRACE START] Executing generate_data with args=(<src.data_generator.DataGenerator object at 0x0000020083FE8D70>,), kwargs={}
+2026-05-17 10:42:59,854 - SnitchMCP - INFO - [STRUCTURED] {"timestamp": "2026-05-17T10:42:59.854279", "event_type": "DataGenerationStart", "message": "Generating 100 records of mock data.", "metadata": {}}
+2026-05-17 10:42:59,869 - SnitchMCP - INFO - [STRUCTURED] {"timestamp": "2026-05-17T10:42:59.869350", "event_type": "AnalyticsEvent", "message": "Action: Dataset Generated", "metadata": {"num_rows": 100, "file_path": "data/students_data.csv"}}
+2026-05-17 10:42:59,870 - SnitchMCP - INFO - [PERFORMANCE] generate_data completed in 0.0163 seconds.
